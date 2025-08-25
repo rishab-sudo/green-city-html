@@ -1,0 +1,1741 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="stylesheet" href="styles/aos.css" />
+      <link rel="stylesheet" href="styles/odometer-theme-default.css" />
+      <link rel="stylesheet" href="styles/swiper-bundle.min.css" />
+      <link rel="stylesheet" href="styles/styles.css" />
+
+      <title>Homelist - Finding the Right Property</title>
+   </head>
+
+   <body class="z-[100] bg-white">
+      <!-- Navbar started -->
+       <header
+         class="sticky left-0 top-0 z-50 flex h-nav-2 items-center bg-white shadow-sm"
+      >
+         <nav class="container flex items-center justify-between px-3 2xl:px-0">
+            <div>
+               <a href="index.html">
+                  <img
+                     src="assets/images/logo.png"
+                     alt="Homelist"
+                     class="shrink-0"
+                  />
+               </a>
+            </div>
+
+            <div class="flex items-center gap-x-6 text-nature-500">
+               <menu
+                  class="mr-2.5 hidden items-center gap-x-3 text-sm font-semibold hover:*:text-primary hover:*:duration-300 md:flex lg:gap-x-5 lg:text-[17px] xl:space-x-6"
+               >
+                  
+                   <li>
+                     <a class="group relative" href="index.html"
+                        >Home
+                        <div
+                           aria-hidden="true"
+                           class="absolute top-6 h-[2px] w-0 bg-gradient-to-r from-primary to-primary-400 transition-all duration-500 group-hover:w-[40px]"
+                        ></div
+                     ></a>
+                  </li>
+                   <li>
+                     <a class="group relative" href="about-us.html"
+                        >About Us
+                        <div
+                           aria-hidden="true"
+                           class="absolute top-6 h-[2px] w-0 bg-gradient-to-r from-primary to-primary-400 transition-all duration-500 group-hover:w-[40px]"
+                        ></div
+                     ></a>
+                  </li>
+                   <li>
+                     <a class="group relative" href="projects.html"
+                        >Projects
+                        <div
+                           aria-hidden="true"
+                           class="absolute top-6 h-[2px] w-0 bg-gradient-to-r from-primary to-primary-400 transition-all duration-500 group-hover:w-[40px]"
+                        ></div
+                     ></a>
+                  </li>
+                   <li>
+                     <a class="group relative" href="gallery.html"
+                        >Gallery
+                        <div
+                           aria-hidden="true"
+                           class="absolute top-6 h-[2px] w-0 bg-gradient-to-r from-primary to-primary-400 transition-all duration-500 group-hover:w-[40px]"
+                        ></div
+                     ></a>
+                  </li>
+                   <li>
+                     <a class="group relative" href="contact-us.html"
+                        >Contact us
+                        <div
+                           aria-hidden="true"
+                           class="absolute top-6 h-[2px] w-0 bg-gradient-to-r from-primary to-primary-400 transition-all duration-500 group-hover:w-[40px]"
+                        ></div
+                     ></a>
+                  </li>
+
+                 
+               </menu>
+               
+            </div>
+         </nav>
+      </header>
+      <!-- Navbar ended -->
+
+      <!-- Hero Section Start -->
+      <section
+         class="section-padding container flex flex-col gap-14 px-3 lg:flex-row 2xl:px-0"
+      >
+         <div class="grid flex-1">
+            <div>
+               <h1
+                  data-aos="fade-right"
+                  class="mb-4 text-center text-5xl font-bold -tracking-[2%] text-nature-800 lg:mb-6 lg:text-start lg:text-6xl lg:leading-[84px] xl:mb-[30px] xl:text-7xl"
+               >
+                  Let's find a modern home for you
+               </h1>
+               <p
+                  data-aos="fade-right"
+                  data-aos-delay="150"
+                  class="text-center font-poppins text-lg font-normal -tracking-[2%] text-nature-300 md:text-xl lg:text-start lg:text-2xl"
+               >
+                  Find a home or space from our search bar. Enter your specific
+                  location, property tupe and price range.
+               </p>
+
+               <!-- Form from SM to Large -->
+               <div
+                  data-aos="fade-down"
+                  data-aos-delay="300"
+                  class="relative z-20 mt-7 hidden h-[70px] sm:block md:mt-10 md:h-[90px] lg:mt-12 lg:h-[120px] xl:mt-[60px]"
+               >
+                  <form
+                     action="#"
+                     class="my__gradient absolute left-0 top-0 flex w-full items-center justify-between rounded-md border border-[#ededed] bg-white px-4 py-4 shadow-shadow4 md:px-6 md:py-[18px] lg:w-[900px] lg:px-8 lg:py-5 xl:px-10 xl:py-[25px]"
+                  >
+                     <div class="space-y-1 lg:space-y-[10px]">
+                        <label
+                           for="city"
+                           class="font-poppins text-xs font-normal text-nature-200 md:text-sm lg:text-base"
+                        >
+                           City/Street
+                        </label>
+                        <div class="flex items-center gap-x-1.5 lg:gap-x-2.5">
+                           <input
+                              type="text"
+                              id="city"
+                              class="focus:placeholder:text-new-300 m-0 block size-fit w-full max-w-28 appearance-none rounded-lg border-0 bg-transparent !p-0 font-poppins text-xs text-nature-500 shadow-none placeholder:text-xs placeholder:font-medium placeholder:text-nature-500 focus:outline-none focus:ring-0 md:text-sm placeholder:md:text-sm lg:text-base placeholder:lg:text-base"
+                              placeholder="New Your City"
+                           />
+                           <i class="fa-solid fa-sort text-[10px]"></i>
+                        </div>
+                     </div>
+
+                     <div
+                        class="hidden !h-[50px] !w-[1px] bg-gray-300 md:block"
+                     ></div>
+
+                     <div class="flex flex-col items-center justify-center">
+                        <div class="space-y-1 lg:space-y-[10px]">
+                           <label
+                              for="type"
+                              class="font-poppins text-xs font-normal text-nature-200 md:text-sm lg:text-base"
+                           >
+                              Property Type
+                           </label>
+                           <div
+                              class="flex items-center gap-x-1.5 lg:gap-x-2.5"
+                           >
+                              <input
+                                 type="text"
+                                 id="type"
+                                 class="focus:placeholder:text-new-300 m-0 block size-fit w-full max-w-28 appearance-none rounded-lg border-0 bg-transparent !p-0 font-poppins text-xs text-nature-500 shadow-none placeholder:text-xs placeholder:font-medium placeholder:text-nature-500 focus:outline-none focus:ring-0 md:text-sm placeholder:md:text-sm lg:text-base placeholder:lg:text-base"
+                                 placeholder="Duplex House"
+                              />
+                              <i class="fa-solid fa-sort text-[10px]"></i>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div
+                        class="hidden !h-[50px] !w-[1px] bg-gray-300 md:block"
+                     ></div>
+                     <div class="flex flex-col items-center justify-center">
+                        <div class="space-y-1 lg:space-y-[10px]">
+                           <label
+                              for="price"
+                              class="font-poppins text-xs font-normal text-nature-200 md:text-sm lg:text-base"
+                           >
+                              Price Randge
+                           </label>
+                           <div
+                              class="flex items-center gap-x-1.5 lg:gap-x-2.5"
+                           >
+                              <input
+                                 type="text"
+                                 id="price"
+                                 class="focus:placeholder:text-new-300 m-0 block size-fit w-full max-w-28 appearance-none rounded-lg border-0 bg-transparent !p-0 font-poppins text-xs text-nature-500 shadow-none placeholder:text-xs placeholder:font-medium placeholder:text-nature-500 focus:outline-none focus:ring-0 md:text-sm placeholder:md:text-sm lg:text-base placeholder:lg:text-base"
+                                 placeholder="$18,000 - 30,000"
+                              />
+                              <i class="fa-solid fa-sort text-[10px]"></i>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div
+                        class="hidden !h-[50px] !w-[1px] bg-gray-300 md:block"
+                     ></div>
+
+                     <div class="flex items-center justify-center md:w-auto">
+                        <div>
+                           <button
+                              type="submit"
+                              class="flex size-fit items-center gap-x-4 rounded-xl bg-primary px-2.5 py-2 font-normal text-white md:px-3 md:py-[10px] lg:px-[14px] lg:py-[14px] xl:px-4 xl:py-4"
+                           >
+                              <i
+                                 class="fa-solid fa-magnifying-glass text-lg text-white lg:text-xl"
+                              ></i>
+                              <span class="hidden !font-normal md:block"
+                                 >Search</span
+                              >
+                           </button>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+
+            <div
+               data-aos="fade-up"
+               data-aos-delay="300"
+               class="mx-auto mt-4 flex size-fit gap-x-4 md:mt-6 md:gap-x-9 lg:mx-0 lg:mt-8 lg:gap-x-12 xl:mt-10 xl:gap-x-[60px]"
+            >
+               <div>
+                  <h2 class="text-[34px] font-medium text-nature-500 lg:mb-3">
+                     <span id="h2-award" class="odometer">0</span>K<span
+                        class="text-primary"
+                        >+</span
+                     >
+                  </h2>
+                  <p
+                     class="font-poppins font-normal text-nature-200 lg:text-lg"
+                  >
+                     Award Winning
+                  </p>
+               </div>
+
+               <div>
+                  <h2 class="text-[34px] font-medium text-nature-500 lg:mb-3">
+                     <span id="h2-property" class="odometer"></span>K<span
+                        class="text-primary"
+                        >+</span
+                     >
+                  </h2>
+                  <p
+                     class="font-poppins font-normal text-nature-200 lg:text-lg"
+                  >
+                     Property Ready
+                  </p>
+               </div>
+
+               <div>
+                  <h2 class="text-nature-500lg:mb-3 text-[34px] font-medium">
+                     <span id="h2-customer" class="odometer"></span>M<span
+                        class="text-primary"
+                        >+</span
+                     >
+                  </h2>
+                  <p
+                     class="font-poppins font-normal text-nature-200 lg:text-lg"
+                  >
+                     Happy Customer
+                  </p>
+               </div>
+            </div>
+         </div>
+         <div data-aos="fade-left" class="mx-auto size-fit">
+            <img
+               src="assets/images/image-59.png"
+               alt="Homelist2"
+               class="h-auto md:max-w-[500px] lg:max-w-[617px]"
+            />
+         </div>
+
+         <!-- Small to SM -->
+         <div class="container -mt-5 sm:hidden">
+            <form action="#" class="w-full">
+               <div class="space-y-2 pb-2">
+                  <div class="flex">
+                     <span
+                        class="inline-flex items-center rounded-s-md border border-e-0 border-gray-300 bg-gray-200 px-3 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-600 dark:text-gray-400"
+                     >
+                        <i class="fa-solid fa-location-crosshairs text-sm"></i>
+                     </span>
+                     <input
+                        type="text"
+                        class="block w-full min-w-0 flex-1 rounded-none rounded-e-lg border border-gray-300 bg-gray-50 p-2.5 text-sm text-gray-900 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 dark:focus:border-blue-500 dark:focus:ring-blue-500"
+                        placeholder="New York City, USA"
+                     />
+                  </div>
+
+                  <div class="flex">
+                     <span
+                        class="inline-flex items-center rounded-s-md border border-e-0 border-gray-300 bg-gray-200 px-3 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-600 dark:text-gray-400"
+                     >
+                        <i class="fa-solid fa-house-chimney text-sm"></i>
+                     </span>
+                     <input
+                        type="text"
+                        class="block w-full min-w-0 flex-1 rounded-none rounded-e-lg border border-gray-300 bg-gray-50 p-2.5 text-sm text-gray-900 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 dark:focus:border-blue-500 dark:focus:ring-blue-500"
+                        placeholder="Duplex House"
+                     />
+                  </div>
+
+                  <div class="flex">
+                     <span
+                        class="inline-flex items-center rounded-s-md border border-e-0 border-gray-300 bg-gray-200 px-3 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-600 dark:text-gray-400"
+                     >
+                        <i
+                           class="fa-solid fa-sack-dollar text-sm lg:text-base"
+                        ></i>
+                     </span>
+                     <input
+                        type="text"
+                        class="block w-full min-w-0 flex-1 rounded-none rounded-e-lg border border-gray-300 bg-gray-50 p-2.5 text-sm text-gray-900 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 dark:focus:border-blue-500 dark:focus:ring-blue-500"
+                        placeholder="4,00 - 5,00$"
+                     />
+                  </div>
+               </div>
+               <div class="grid w-full grid-cols-4 divide-x font-medium">
+                  <button
+                     type="button"
+                     class="h1-search-sm active rounded-l-md py-2"
+                  >
+                     Sell
+                  </button>
+                  <button type="button" class="h1-search-sm py-2">Buy</button>
+                  <button type="button" class="h1-search-sm py-2">Rent</button>
+                  <button
+                     type="submit"
+                     class="h1-search-sm rounded-r-md bg-primary py-2 text-white"
+                  >
+                     <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                  </button>
+               </div>
+            </form>
+         </div>
+      </section>
+      <!-- Hero Section -->
+
+       <!-- About Start -->
+      <section class="container grid gap-3 px-3 md:grid-cols-2 2xl:px-0">
+         <div data-aos="fade-right" class="flex flex-col justify-center">
+            <h2 class="heading-2 !text-start xl:leading-[64px]">
+               The perfect blend of comfort and style
+            </h2>
+
+            <div>
+               <div class="flex items-center gap-x-2 md:gap-x-2.5 lg:gap-x-3">
+                  <img
+                     src="assets/icons/badge.svg"
+                     alt="Homelist3_about"
+                     class="size-5 sm:size-6 md:size-7 lg:size-8"
+                  />
+                  <h4 class="text-xl font-medium text-new-900 lg:text-2xl">
+                     Find excellent deals
+                  </h4>
+               </div>
+               <p
+                  class="mt-3 font-poppins text-sm text-new-800 md:mt-4 md:text-base lg:mt-5 lg:text-lg"
+               >
+                  Find a home or space from our search bar. Enter your specific
+                  location, property tupe space from
+               </p>
+            </div>
+
+            <div class="my-5 sm:my-6 md:my-7 lg:my-8">
+               <div class="flex items-center gap-x-2 md:gap-x-2.5 lg:gap-x-3">
+                  <img
+                     src="assets/icons/badge-secondary.svg"
+                     alt="Homelist3_about"
+                     class="size-5 sm:size-6 md:size-7 lg:size-8"
+                  />
+                  <h4 class="text-xl font-medium text-new-900 lg:text-2xl">
+                     Find excellent deals
+                  </h4>
+               </div>
+               <p
+                  class="mt-3 font-poppins text-sm text-new-800 md:mt-4 md:text-base lg:mt-5 lg:text-lg"
+               >
+                  Find a home or space from our search bar. Enter your specific
+                  location, property tupe space from
+               </p>
+            </div>
+
+            <a
+               href="#"
+               class="btn btn-secondary btn-rounded flex items-center gap-x-2.5"
+               ><span>See More</span><i class="fa-solid fa-arrow-right"></i
+            ></a>
+         </div>
+         <div data-aos="fade-left" class="mx-auto size-fit">
+            <img src="assets/images/image-60.png" alt="Homelist3_about" />
+         </div>
+      </section>
+      <!-- About End -->
+
+      <!-- Category Start -->
+      <section
+         class="container px-3 pt-10 md:pt-16 lg:pt-24 xl:pt-[120px] 2xl:px-0"
+      >
+         <div
+            class="flex flex-col gap-y-5 md:flex-row md:items-end md:justify-between"
+         >
+            <div
+               data-aos="fade-right"
+               class="w-full md:max-w-[75%] lg:max-w-[50%]"
+            >
+               <h2 class="heading-2 !text-start">Experience Luxury</h2>
+               <p class="heading-tagline !mb-0 !text-start">
+                  We have been operating for over a decade, providing top-notch
+                  services to our clients and building a strong track record
+               </p>
+            </div>
+            <div data-aos="fade-left">
+               <a
+                  href="#"
+                  class="flex size-fit items-center gap-x-1.5 rounded-full border border-secondary px-6 py-3.5 text-center font-poppins text-sm text-new-900 transition-all hover:border-secondary hover:text-secondary md:gap-x-2 md:px-7 md:py-4 md:text-base lg:px-8 lg:text-lg"
+                  ><span>Explore More</span
+                  ><i class="fa-solid fa-arrow-right"></i
+               ></a>
+            </div>
+         </div>
+
+         <div
+            class="mt-8 grid w-full gap-4 sm:gap-5 md:mt-10 md:grid-cols-2 md:gap-6 lg:mt-12 lg:grid-cols-3 xl:mt-[60px] xl:gap-[30px]"
+         >
+            <!-- Card 1 -->
+            <div
+               data-aos="zoom-in"
+               data-aos-duration="1000"
+               data-aos-easing="ease-in-out"
+               class="h3-category-card"
+            >
+               <div class="h3-category-img">
+                  <img
+                     src="assets/icons/category-1.png"
+                     alt="Homelist3_category"
+                  />
+               </div>
+               <h4>Buy a home</h4>
+               <p>
+                  Real estate is a lucrative ind involves the is a buying selli
+                  ng and reproperties Real
+               </p>
+               <a href="#">
+                  <span>See More</span
+                  ><i class="fa-solid fa-arrow-right text-secondary"></i>
+               </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+               data-aos="zoom-in"
+               data-aos-duration="1000"
+               data-aos-easing="ease-in-out"
+               class="h3-category-card"
+            >
+               <div class="h3-category-img">
+                  <img
+                     src="assets/icons/category-2.png"
+                     alt="Homelist3_category"
+                  />
+               </div>
+               <h4>Rent a home</h4>
+               <p>
+                  Real estate is a lucrative ind involves the is a buying selli
+                  ng and reproperties Real
+               </p>
+               <a href="#">
+                  <span>See More</span
+                  ><i class="fa-solid fa-arrow-right text-secondary"></i>
+               </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+               data-aos="zoom-in"
+               data-aos-duration="1000"
+               data-aos-easing="ease-in-out"
+               class="h3-category-card col-span-1 md:col-span-2 lg:col-span-1"
+            >
+               <div class="h3-category-img">
+                  <img
+                     src="assets/icons/category-3.png"
+                     alt="Homelist3_category"
+                  />
+               </div>
+               <h4>Sell property</h4>
+               <p>
+                  Real estate is a lucrative ind involves the is a buying selli
+                  ng and reproperties Real
+               </p>
+               <a href="#">
+                  <span>See More</span
+                  ><i class="fa-solid fa-arrow-right text-secondary"></i>
+               </a>
+            </div>
+         </div>
+      </section>
+      <!-- Category End -->
+
+
+       <!-- User Reviews section Start -->
+      <section
+         class="user-reviews-swiper section-padding container flex flex-col items-center justify-center overflow-hidden px-3 2xl:px-0"
+      >
+         <h2 data-aos="zoom-in-up" class="heading-2 mb-2.5 md:mb-3.5 lg:mb-5">
+            Tripen is a favorite among people
+         </h2>
+         <p data-aos="zoom-in-up" data-aos-delay="150" class="heading-tagline">
+            Transform your online presence with our innovative
+         </p>
+
+         <div class="swiper-wrapper my-4 w-full md:my-7 lg:my-9 xl:my-12">
+            <!-- Card 1 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-95.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Ali Tufan</h6>
+                     <span>Marketing</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “Cognizant of the need for a responsive and interactive
+                     website, we sought the expertise of for their AI Chatbot
+                     Website Design services. ”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-96.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Albert Flores</h6>
+                     <span>Designer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-97.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>John Doe</h6>
+                     <span>Developer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “Cognizant of the need for a responsive and interactive
+                     website, we sought the expertise of for their AI Chatbot
+                     Website Design services. ”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-98.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Marvin McKinney</h6>
+                     <span>Marketing</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-95.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Marvin McKinney</h6>
+                     <span>Marketing</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-96.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Albert Flores</h6>
+                     <span>Designer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-97.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Albert Flores</h6>
+                     <span>Designer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-98.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Albert Flores</h6>
+                     <span>Designer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “We highly recommend their AI Chatbot Website Design
+                     services for anyone looking to elevate their online
+                     presence and engage visitors effectively”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-95.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>John Doe</h6>
+                     <span>Developer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “Cognizant of the need for a responsive and interactive
+                     website, we sought the expertise of for their AI Chatbot
+                     Website Design services. ”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-96.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>John Doe</h6>
+                     <span>Developer</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “Cognizant of the need for a responsive and interactive
+                     website, we sought the expertise of for their AI Chatbot
+                     Website Design services. ”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Card 11 -->
+            <div data-aos="flip-left" class="swiper-slide urs-card">
+               <div class="urs-header">
+                  <div class="urs-user-img">
+                     <img
+                        src="assets/images/image-97.png"
+                        alt="Homelist_user_reviews"
+                     />
+                  </div>
+                  <div>
+                     <h6>Ali Tufan</h6>
+                     <span>Marketing</span>
+                  </div>
+               </div>
+               <div class="urs-body">
+                  <p>
+                     “Cognizant of the need for a responsive and interactive
+                     website, we sought the expertise of for their AI Chatbot
+                     Website Design services. ”
+                  </p>
+                  <div class="space-x-px *:text-[18px]">
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-solid fa-star text-[#FBB040]"></i>
+                     </button>
+                     <button>
+                        <i class="fa-regular fa-star text-new-200"></i>
+                     </button>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div
+            data-aos="fade-in"
+            class="reviews-swiper-pagination static mx-auto w-fit text-center"
+         ></div>
+      </section>
+      <!-- User Reviews section End -->
+
+      <!-- Footer Section Start -->
+      <footer class="section-padding-t">
+         <div
+            class="container mb-6 grid w-full max-w-[1230px] grid-cols-6 gap-3 px-3 md:mb-10 md:grid-cols-5 lg:mb-14 2xl:px-0"
+         >
+            <div data-aos="fade-up" class="col-span-4 md:col-span-2">
+               <a href="" class="flex items-center gap-x-3">
+                  <img
+                     src="assets/images/logo.png"
+                     alt="Homelist"
+                     class="size-fit"
+                  />
+               </a>
+
+               <div class="mt-10">
+                  <h5 class="mb-5 text-lg font-bold text-nature-600 md:text-xl">
+                     Address
+                  </h5>
+                  <address
+                     class="font-poppins text-sm text-nature-400 md:text-base"
+                  >
+                     Your address goes there
+                     <span class="my-2 block">+(088) 123 456 789</span>
+                     mail@example.com
+                  </address>
+               </div>
+            </div>
+            <div
+               data-aos="fade-up"
+               data-aos-delay="150"
+               class="col-span-2 md:col-span-1"
+            >
+               <h5
+                  class="mb-2.5 text-lg font-bold text-nature-600 md:mb-3.5 md:text-xl lg:mb-5"
+               >
+                  About Us
+               </h5>
+               <ul
+                  class="grid gap-2 font-poppins text-sm text-nature-400 md:gap-3 md:text-base lg:gap-4"
+               >
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Press</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Resources and Policies</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Careers</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Content Integrity</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Investor Relations</a>
+                  </li>
+               </ul>
+            </div>
+            <div
+               data-aos="fade-up"
+               data-aos-delay="300"
+               class="col-span-3 md:col-span-1"
+            >
+               <h5
+                  class="mb-2.5 text-lg font-bold text-nature-600 md:mb-3.5 md:text-xl lg:mb-5"
+               >
+                  Tour by Categories
+               </h5>
+               <ul
+                  class="grid gap-2 font-poppins text-sm text-nature-400 md:gap-3 md:text-base lg:gap-4"
+               >
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Outdoor Activities</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">City Tours </a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Cultural & Thematic Tours</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Indulgence & Luxury Tours</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Family Friendly Tours</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Relaxation Tours</a>
+                  </li>
+               </ul>
+            </div>
+            <div
+               data-aos="fade-up"
+               data-aos-delay="450"
+               class="col-span-3 md:col-span-1"
+            >
+               <h5
+                  class="mb-2.5 text-lg font-bold text-nature-600 md:mb-3.5 md:text-xl lg:mb-5"
+               >
+                  Tripadvisor Sites
+               </h5>
+               <ul
+                  class="grid gap-2 font-poppins text-sm text-nature-400 md:gap-3 md:text-base lg:gap-4"
+               >
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Jetsetter</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Cruise Critic</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Seat Guru</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Holiday Lettings</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Vacation Home</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Rentals</a>
+                  </li>
+                  <li class="transition-all hover:text-nature-500">
+                     <a href="#">Reco Trip Designers</a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+         <div class="container max-w-[1230px]">
+            <hr />
+         </div>
+         <div
+            class="container mb-3.5 mt-5 flex max-w-[1230px] flex-col items-center justify-center gap-y-3.5 px-3 md:mb-6 md:mt-10 md:flex-row md:justify-between lg:mb-9 lg:mt-[54px] 2xl:px-0"
+         >
+            <p class="text-sm leading-[14px] text-nature-400">
+               &copy;2024 Homelist Creative
+            </p>
+            <p
+               class="pt-3.5 text-center text-sm leading-[14px] text-nature-400 sm:hidden"
+            >
+               Get The App
+            </p>
+            <div class="flex items-center gap-x-2 md:gap-x-3">
+               <p
+                  class="hidden text-sm leading-[14px] text-nature-400 sm:inline-block"
+               >
+                  Get The App
+               </p>
+               <a href="#">
+                  <img
+                     src="assets/images/image-56.png"
+                     alt="Homelist_footer"
+                     class="max-h-[38px] max-w-[135px] object-cover object-center"
+                  />
+               </a>
+               <a href="#">
+                  <img
+                     src="assets/images/image-7.png"
+                     alt="Homelist_footer"
+                     class="max-h-[38px] max-w-[135px] object-cover object-center"
+                  />
+               </a>
+            </div>
+            <div class="flex items-center gap-x-4 md:gap-x-7 lg:gap-x-10">
+               <p class="text-sm leading-[14px] text-nature-400">Follow Us</p>
+               <ul class="flex items-center gap-x-4 md:gap-x-7 lg:gap-x-10">
+                  <li>
+                     <a href="#"
+                        ><i
+                           class="fa-brands fa-facebook-f text-sm text-nature-200 transition-all hover:text-[#1877f2] md:text-base lg:text-lg"
+                        ></i
+                     ></a>
+                  </li>
+                  <li>
+                     <a href="#"
+                        ><i
+                           class="fa-brands fa-x-twitter text-sm text-nature-200 transition-all hover:text-[#000] md:text-base lg:text-lg"
+                        ></i
+                     ></a>
+                  </li>
+                  <li>
+                     <a href="#"
+                        ><i
+                           class="fa-brands fa-instagram text-sm text-nature-200 transition-all hover:text-[#c32aa3] md:text-base lg:text-lg"
+                        ></i
+                     ></a>
+                  </li>
+                  <li>
+                     <a href="#"
+                        ><i
+                           class="fa-brands fa-linkedin-in text-sm text-nature-200 transition-all hover:text-[#0a66c2] md:text-base lg:text-lg"
+                        ></i
+                     ></a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </footer>
+
+      <!-- NOTE: splitted content -->
+
+      <!-- drawer component -->
+      <div
+         id="drawer-right-example"
+         class="fixed right-0 top-0 z-[60] h-screen w-96 translate-x-full overflow-y-auto border-l bg-white p-10 transition-transform"
+         tabindex="-1"
+         aria-labelledby="drawer-right-label"
+      >
+         <a href="index.html">
+            <img src="assets/images/logo.png" alt="Homelist" />
+         </a>
+         <button
+            type="button"
+            data-drawer-hide="drawer-right-example"
+            aria-controls="drawer-right-example"
+            class="group absolute right-10 top-10 inline-flex size-[38px] items-center justify-center rounded-full bg-rose-100 text-sm text-rose-600"
+         >
+            <svg
+               class="size-3.5 transition-transform duration-500 ease-in-out group-hover:rotate-180"
+               aria-hidden="true"
+               xmlns="http://www.w3.org/2000/svg"
+               fill="none"
+               viewBox="0 0 14 14"
+            >
+               <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6"
+               />
+            </svg>
+            <span class="sr-only">Close menu</span>
+         </button>
+
+         <div class="mt-8">
+            <article
+               class="prose prose-ul:m-0 prose-ul:list-none prose-ul:space-y-2.5 prose-ul:pl-0 prose-li:pl-0"
+            >
+               <h3>About Us</h3>
+               <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Corporis quos illo odio incidunt optio sunt impedit! Quis
+                  nesciunt, expedita doloribus temporibus eos, eum corporis amet
+                  voluptatem sapiente consectetur exercitationem doloremque?
+               </p>
+               <h3>Contact Info</h3>
+               <div>
+                  <ul>
+                     <li>
+                        <h4 class="m-0 font-semibold">Email</h4>
+                        <div class="flex items-center gap-x-1.5">
+                           <span
+                              class="inline-flex size-8 items-center justify-center rounded-md bg-primary-50 text-primary"
+                           >
+                              <i class="fa-solid fa-envelope text-primary"></i>
+                           </span>
+                           <span class="text-base leading-none text-slate-500"
+                              >support@homelist.com</span
+                           >
+                        </div>
+                     </li>
+                     <li>
+                        <h4 class="m-0 font-semibold">Phone</h4>
+                        <div class="flex items-center gap-x-1.5">
+                           <span
+                              class="inline-flex size-8 items-center justify-center rounded-md bg-primary-50 text-primary"
+                           >
+                              <i class="fa-solid fa-phone text-primary"></i>
+                           </span>
+                           <span class="text-base text-slate-500"
+                              >+880 131 245 6340</span
+                           >
+                        </div>
+                     </li>
+                     <li>
+                        <h4 class="m-0 font-semibold">Address</h4>
+                        <div class="flex items-center gap-x-1.5">
+                           <span
+                              class="inline-flex size-8 items-center justify-center rounded-md bg-primary-50 text-primary"
+                           >
+                              <i
+                                 class="fa-solid fa-map-marker-alt text-primary"
+                              ></i>
+                           </span>
+                           <span class="text-base text-slate-500"
+                              >1234, Street, City, USA.</span
+                           >
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+
+               <div class="mt-8">
+                  <h3>Follow Us</h3>
+                  <menu class="flex items-center gap-x-2.5">
+                     <li>
+                        <a
+                           href="#"
+                           class="group flex size-10 items-center justify-center rounded-full bg-primary-50"
+                        >
+                           <i
+                              class="fa-brands fa-facebook text-lg text-primary transition-transform duration-700 group-hover:rotate-[360deg] group-hover:scale-125"
+                           ></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a
+                           href="#"
+                           class="group flex size-10 items-center justify-center rounded-full bg-primary-50"
+                        >
+                           <i
+                              class="fa-brands fa-twitter text-lg text-primary transition-transform duration-700 group-hover:rotate-[360deg] group-hover:scale-125"
+                           ></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a
+                           href="#"
+                           class="group flex size-10 items-center justify-center rounded-full bg-primary-50"
+                        >
+                           <i
+                              class="fa-brands fa-instagram text-lg text-primary transition-transform duration-700 group-hover:rotate-[360deg] group-hover:scale-125"
+                           ></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a
+                           href="#"
+                           class="group flex size-10 items-center justify-center rounded-full bg-primary-50"
+                        >
+                           <i
+                              class="fa-brands fa-linkedin text-lg text-primary transition-transform duration-700 group-hover:rotate-[360deg] group-hover:scale-125"
+                           ></i>
+                        </a>
+                     </li>
+                  </menu>
+               </div>
+            </article>
+         </div>
+      </div>
+
+      <!-- search modal -->
+      <div
+         id="search-modal"
+         data-modal-backdrop="static"
+         tabindex="-1"
+         aria-hidden="true"
+         class="fixed left-0 right-0 top-0 z-50 hidden h-[calc(100%-1rem)] max-h-full w-full items-center justify-center overflow-y-auto overflow-x-hidden md:inset-0"
+      >
+         <div
+            class="flex max-h-full w-full max-w-screen-md flex-col items-center justify-center p-4"
+         >
+            <button
+               data-modal-hide="search-modal"
+               class="group flex size-8 items-center justify-center rounded-full bg-rose-100 text-xl text-rose-600"
+            >
+               <i
+                  class="fa-solid fa-times transition-transform duration-500 group-hover:rotate-180"
+               ></i>
+            </button>
+
+            <form class="mx-auto mt-16 w-full">
+               <label
+                  for="default-search"
+                  class="sr-only mb-2 text-sm font-medium text-gray-900"
+                  >Search</label
+               >
+               <div class="relative">
+                  <div
+                     class="pointer-events-none absolute inset-y-0 start-0 flex items-center ps-3"
+                  >
+                     <svg
+                        class="h-4 w-4 text-gray-500"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 20 20"
+                     >
+                        <path
+                           stroke="currentColor"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           stroke-width="2"
+                           d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+                        />
+                     </svg>
+                  </div>
+                  <input
+                     type="search"
+                     id="default-search"
+                     class="block w-full rounded-lg border border-gray-300 bg-gray-50 p-4 ps-10 text-sm text-gray-900 focus:border-primary focus:ring-primary"
+                     placeholder="Search for Properties..."
+                     required
+                  />
+                  <button
+                     type="submit"
+                     class="absolute bottom-2.5 end-2.5 rounded-lg bg-primary-600 px-4 py-2 text-sm font-medium text-white hover:bg-primary focus:outline-none focus:ring-4 focus:ring-blue-300"
+                  >
+                     Search
+                  </button>
+               </div>
+            </form>
+         </div>
+      </div>
+      <!-- splitd content end -->
+
+      <!-- responsive menu content started -->
+      <div
+         id="responsive-menu"
+         tabindex="-1"
+         aria-labelledby="responsive-menu-label"
+         class="fixed left-0 top-0 z-[60] h-screen w-64 -translate-x-full overflow-y-auto border-r bg-white p-4 transition-transform"
+      >
+         <a href="#">
+            <img src="assets/images/logo.png" />
+         </a>
+         <button
+            type="button"
+            data-drawer-hide="responsive-menu"
+            aria-controls="responsive-menu"
+            class="absolute end-2.5 top-2.5 inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent text-sm text-gray-400 hover:bg-gray-200 hover:text-gray-900 dark:hover:bg-gray-600 dark:hover:text-white"
+         >
+            <svg
+               class="h-3 w-3"
+               aria-hidden="true"
+               xmlns="http://www.w3.org/2000/svg"
+               fill="none"
+               viewBox="0 0 14 14"
+            >
+               <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6"
+               />
+            </svg>
+            <span class="sr-only">Close menu</span>
+         </button>
+         <div class="overflow-y-auto py-4">
+            <ul class="space-y-2 font-medium">
+               <!-- homes -->
+               <li>
+                  <button
+                     type="button"
+                     class="group flex w-full items-center rounded-lg p-2 text-base text-gray-900 transition duration-75 hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+                     aria-controls="dropdown-homes"
+                     data-collapse-toggle="dropdown-homes"
+                  >
+                     <i
+                        class="fa-solid fa-house h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+                     <span class="ms-3 flex-1 whitespace-nowrap text-left"
+                        >Homes</span
+                     >
+                     <svg
+                        class="h-3 w-3"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 10 6"
+                     >
+                        <path
+                           stroke="currentColor"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           stroke-width="2"
+                           d="m1 1 4 4 4-4"
+                        />
+                     </svg>
+                  </button>
+                  <ul id="dropdown-homes" class="hidden space-y-2 py-2">
+                     <li>
+                        <a
+                           href="index.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Home 1</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="index2.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Home 2</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="index3.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Home 3</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="index4.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Home 4</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="index5.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Home 5</a
+                        >
+                     </li>
+                  </ul>
+               </li>
+
+               <!-- property -->
+               <li>
+                  <button
+                     type="button"
+                     class="group flex w-full items-center rounded-lg p-2 text-base text-gray-900 transition duration-75 hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+                     aria-controls="dropdown-property"
+                     data-collapse-toggle="dropdown-property"
+                  >
+                     <i
+                        class="fa-solid fa-umbrella-beach h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+                     <span class="ms-3 flex-1 whitespace-nowrap text-left"
+                        >Property</span
+                     >
+                     <svg
+                        class="h-3 w-3"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 10 6"
+                     >
+                        <path
+                           stroke="currentColor"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           stroke-width="2"
+                           d="m1 1 4 4 4-4"
+                        />
+                     </svg>
+                  </button>
+                  <ul id="dropdown-property" class="hidden space-y-2 py-2">
+                     <li>
+                        <a
+                           href="properties.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Properties</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="property.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Property Details</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="property2.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Property Details V2</a
+                        >
+                     </li>
+                  </ul>
+               </li>
+
+               <!-- project -->
+               <li>
+                  <button
+                     type="button"
+                     class="group flex w-full items-center rounded-lg p-2 text-base text-gray-900 transition duration-75 hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+                     aria-controls="dropdown-project"
+                     data-collapse-toggle="dropdown-project"
+                  >
+                     <i
+                        class="fa-solid fa-diagram-project h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+                     <span class="ms-3 flex-1 whitespace-nowrap text-left"
+                        >Project</span
+                     >
+                     <svg
+                        class="h-3 w-3"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 10 6"
+                     >
+                        <path
+                           stroke="currentColor"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           stroke-width="2"
+                           d="m1 1 4 4 4-4"
+                        />
+                     </svg>
+                  </button>
+                  <ul id="dropdown-project" class="hidden space-y-2 py-2">
+                     <li>
+                        <a
+                           href="projects.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Projects</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="project.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Project Details</a
+                        >
+                     </li>
+                  </ul>
+               </li>
+
+               <!-- blog -->
+               <li>
+                  <button
+                     type="button"
+                     class="group flex w-full items-center rounded-lg p-2 text-base text-gray-900 transition duration-75 hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+                     aria-controls="dropdown-blog"
+                     data-collapse-toggle="dropdown-blog"
+                  >
+                     <i
+                        class="fa-brands fa-microblog h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+                     <span class="ms-3 flex-1 whitespace-nowrap text-left"
+                        >Blogs</span
+                     >
+                     <svg
+                        class="h-3 w-3"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 10 6"
+                     >
+                        <path
+                           stroke="currentColor"
+                           stroke-linecap="round"
+                           stroke-linejoin="round"
+                           stroke-width="2"
+                           d="m1 1 4 4 4-4"
+                        />
+                     </svg>
+                  </button>
+                  <ul id="dropdown-blog" class="hidden space-y-2 py-2">
+                     <li>
+                        <a
+                           href="blogs.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Blogs</a
+                        >
+                     </li>
+                     <li>
+                        <a
+                           href="blog.html"
+                           class="group flex w-full items-center rounded-lg p-2 pl-11 text-gray-900 transition duration-75 hover:bg-gray-100"
+                           >Blog Details</a
+                        >
+                     </li>
+                  </ul>
+               </li>
+
+               <li>
+                  <a
+                     href="map-view-1.html"
+                     class="group flex items-center rounded-lg p-2 text-gray-900 hover:bg-gray-100"
+                  >
+                     <i
+                        class="fa-solid fa-location-crosshairs h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+
+                     <span class="ms-3 flex-1 whitespace-nowrap"
+                        >Map View 1</span
+                     >
+                  </a>
+               </li>
+
+               <li>
+                  <a
+                     href="map-view-2.html"
+                     class="group flex items-center rounded-lg p-2 text-gray-900 hover:bg-gray-100"
+                  >
+                     <i
+                        class="fa-solid fa-location-crosshairs h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+
+                     <span class="ms-3 flex-1 whitespace-nowrap"
+                        >Map View 2</span
+                     >
+                  </a>
+               </li>
+
+               <li>
+                  <a
+                     href="map-view-3.html"
+                     class="group flex items-center rounded-lg p-2 text-gray-900 hover:bg-gray-100"
+                  >
+                     <i
+                        class="fa-solid fa-location-crosshairs h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+
+                     <span class="ms-3 flex-1 whitespace-nowrap"
+                        >Map View 3</span
+                     >
+                  </a>
+               </li>
+
+               <li>
+                  <a
+                     href="faq.html"
+                     class="group flex items-center rounded-lg p-2 text-gray-900 hover:bg-gray-100"
+                  >
+                     <i
+                        class="fa-solid fa-circle-question h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+
+                     <span class="ms-3 flex-1 whitespace-nowrap">FAQs</span>
+                  </a>
+               </li>
+
+               <li>
+                  <a
+                     href="contact.html"
+                     class="group flex items-center rounded-lg p-2 text-gray-900 hover:bg-gray-100"
+                  >
+                     <i
+                        class="fa-solid fa-paper-plane h-5 w-5 flex-shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900"
+                     ></i>
+
+                     <span class="ms-3 flex-1 whitespace-nowrap">Contact</span>
+                  </a>
+               </li>
+            </ul>
+         </div>
+      </div>
+      <!-- Splitted code ended -->
+
+      <!-- Footer Section End -->
+      <script src="js/fontawesome.min.js"></script>
+      <script src="js/flowbite.min.js"></script>
+      <script src="js/aos.js"></script>
+      <script src="js/odometer.js"></script>
+      <script src="js/swiper-bundle.min.js"></script>
+      <script src="js/index.js"></script>
+      <script>
+         AOS.init({
+            delay: 0,
+            duration: 1000,
+         });
+
+         const swiper = new Swiper(".user-reviews-swiper", {
+            slidesPerView: 4,
+            pagination: {
+               el: ".reviews-swiper-pagination",
+               clickable: true,
+            },
+            autoplay: {
+               delay: 2500,
+               disableOnInteraction: false,
+            },
+            breakpoints: {
+               0: {
+                  slidesPerView: 1,
+                  spaceBetween: 10,
+               },
+               320: {
+                  slidesPerView: 2,
+                  spaceBetween: 10,
+               },
+               640: {
+                  slidesPerView: 2,
+                  spaceBetween: 15,
+               },
+               768: {
+                  slidesPerView: 3,
+                  spaceBetween: 20,
+               },
+               1024: {
+                  slidesPerView: 4,
+                  spaceBetween: 30,
+               },
+            },
+         });
+      </script>
+   </body>
+</html>
